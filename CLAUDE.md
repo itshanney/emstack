@@ -15,6 +15,7 @@ This repo is a collection of prompt files (skills, subagents, slash commands) fo
 ansible-playbook install_skills.yml
 ansible-playbook install_agents.yml
 ansible-playbook install_commands.yml
+ansible-playbook install_all.yml       # runs all three (via import_playbook)
 ```
 
 The only way to "test" a change is to install it and use it in a Claude Code session. Editing files here does nothing until the playbook is re-run.

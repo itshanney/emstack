@@ -1,0 +1,9 @@
+---
+- name: Install skills
+  ansible.builtin.import_playbook: install_skills.yml
+
+- name: Install agents
+  ansible.builtin.import_playbook: install_agents.yml
+
+- name: Install commands
+  ansible.builtin.import_playbook: install_commands.yml

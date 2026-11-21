@@ -52,6 +52,7 @@ Requires [Ansible](https://docs.ansible.com/). Run the playbooks from the repo r
 ansible-playbook install_skills.yml    # skills -> ~/.claude/skills and ~/.gemini/antigravity/skills
 ansible-playbook install_agents.yml    # subagents -> ~/.claude/agents
 ansible-playbook install_commands.yml  # commands -> ~/.claude/commands
+ansible-playbook install_all.yml       # all of the above
 ```
 
 The playbooks copy files and overwrite any existing copies, so re-run them after editing anything in `files/`.
@@ -66,6 +67,7 @@ files/
 install_skills.yml     installs skills (Claude + Gemini)
 install_agents.yml     installs subagents (Claude)
 install_commands.yml   installs commands (Claude)
+install_all.yml        runs all three playbooks above
 ```
 
 ## License
